@@ -21,7 +21,7 @@
         "oxfmt": "0.77.0",
         "oxlint": "1.92.0",
         "oxlint-tsgolint": "7.0.2006",
-        "re-reselect": "6.0.0",
+        "re-reselect": "6.0.1",
         "reselect": "5.3.0",
         "typescript": "7.1.0-beta",
         "vitest": "5.1.0",
@@ -693,7 +693,7 @@
 
     "queue-microtask": ["queue-microtask@1.2.3", "", {}, "sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A=="],
 
-    "re-reselect": ["re-reselect@6.0.0", "", { "peerDependencies": { "reselect": "^5.1.0" } }, "sha512-yQ54DnJwi31hIrQrU4vR02Jz3WJ+2R6Pg9VXvqlGLWDKwCSmDx+6d109VYgt1a8BDjavvm79QYeVR8LCWQfIzw=="],
+    "re-reselect": ["re-reselect@6.0.1", "", { "peerDependencies": { "reselect": "^5.1.0" } }, "sha512-A4860VMUztn1jHgSWyo7Yv99oI5MQciO7BskG9JlT9CDim65SbtZFc7YnFL7K2h3cs6xvp7ffRnTYGsoNDqS9g=="],
 
     "re2js": ["re2js@2.8.6", "", {}, "sha512-xLgQil4kIUCrAzVk9fRSkxkFNwmygLFjVxXrLc65aE1F0+Zsb8rxumFBy4XKyvgMCTL6kilDq3EZ0piE2dP/Dg=="],
 
