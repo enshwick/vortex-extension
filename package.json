@@ -23,7 +23,7 @@
     "eslint-plugin-jsdoc": "65.8.2",
     "fast-check": "4.11.0",
     "fflate": "0.8.4",
-    "lefthook": "2.3.2",
+    "lefthook": "2.3.3",
     "markdownlint-cli2": "0.24.2",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
