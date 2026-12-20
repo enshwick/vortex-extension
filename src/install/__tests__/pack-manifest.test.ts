@@ -4,10 +4,10 @@ import { describe, expect, it } from 'vitest';
 import { PackManifest } from '../pack-manifest';
 
 describe('PackManifest', () => {
-  it('reads the id a manifest declares, whatever else it holds', () => {
+  it('reads the id a manifest declares, whatever else it holds', async () => {
     const id = stringMatching(/^[a-z][a-z0-9-]{0,20}\.[a-z][a-z0-9-]{0,20}$/u);
 
-    assert(
+    await assert(
       property(id, (text) => {
         const manifest = `#:schema ./pack.schema.json\nid = "${text}"\nversion = "0.1.0"\n\n[[setting]]\nid = "not.this"\n`;
 
@@ -16,8 +16,8 @@ describe('PackManifest', () => {
     );
   });
 
-  it('reads no id from any text after a top-level id that is no string, without throwing', () => {
-    assert(
+  it('reads no id from any text after a top-level id that is no string, without throwing', async () => {
+    await assert(
       property(string(), (text) => {
         expect(PackManifest.idOf(`id = 1\n${text}`)).toBeUndefined();
       }),
