@@ -255,8 +255,8 @@ describe('PackagePlan', () => {
     expect(Object.keys(destinations(plan))).toHaveLength(3);
   });
 
-  it('copies each file of a mod archive at most once and nothing outside mods', () => {
-    assert(
+  it('copies each file of a mod archive at most once and nothing outside mods', async () => {
+    await assert(
       property(
         oneof(
           generatedPaths,
@@ -269,8 +269,8 @@ describe('PackagePlan', () => {
     );
   });
 
-  it('copies each file of a loader archive at most once and only its root files outside mods', () => {
-    assert(
+  it('copies each file of a loader archive at most once and only its root files outside mods', async () => {
+    await assert(
       property(
         generatedPaths.map((files) => withLoader(withStub(files))),
         (files) => {
